@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elikhour.github.io/sitemap.xml
