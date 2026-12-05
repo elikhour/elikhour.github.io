@@ -25,9 +25,9 @@
   // ---- levels grid, like the game's Levels screen ----
   var grid = $('lvgrid');
   if (grid) {
-    var html = '<div class="t tut">Tutorial</div>', stars = [2, 2, 2, 2, 0];
+    var html = '<div class="t tut">Tutorial</div>';
     for (var n = 1; n <= 36; n++) {
-      if (n <= 5) html += '<div class="t">' + n + '<i>' + '★★★'.slice(0, stars[n - 1]) + '<span style="color:#d5d9df">' + '★★★'.slice(0, 3 - stars[n - 1]) + '</span></i></div>';
+      if (n === 1) html += '<div class="t">1<i><span style="color:#d5d9df">★★★</span></i></div>';
       else html += '<div class="t lock" aria-hidden="true">' + n + '</div>';
     }
     grid.innerHTML = html;
@@ -38,7 +38,7 @@
     { n: 'Buggy', ch: 'buggy', w: 'wheels/wheel-truck.png' },
     { n: 'Monster Car', ch: 'monster-car', w: 'game/monster-truck-90.png', mon: 1 },
     { n: 'Jungle Taxi', ch: 'jungle-taxi', w: 'wheels/wheel-truck.png' },
-    { n: 'Normal Car', ch: 'normal-car', w: 'wheels/wheel-truck.png' }
+    { n: 'Car', ch: 'normal-car', w: 'wheels/wheel-truck.png' }
   ];
   var ci = 0, paint = 'none', car = $('carousel');
   function carHtml(c, main) {

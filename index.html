@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Line Racer: Draw &amp; Drive – Draw the Road, Physics Racing Game</title>
-<meta name="description" content="Draw the road, then drive on it! Line Racer is a free physics racing game for Android with flips, loops, 36 levels, an Endless mode and a Tutorial.">
+<meta name="description" content="Draw the road, then drive on it! Line Racer is a free physics racing game for Android with flips, 36 levels, an Endless mode and a Tutorial.">
 <link rel="canonical" href="https://elikhour.github.io/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#e4edf8">
@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="Line Racer: Draw &amp; Drive">
 <meta property="og:url" content="https://elikhour.github.io/">
 <meta property="og:title" content="Line Racer: Draw &amp; Drive – draw the road, drive your car">
-<meta property="og:description" content="A physics racing game where you build the road with your finger. Flip, loop and land it. Free on Google Play. Play the mini demo in your browser.">
+<meta property="og:description" content="A physics racing game where you build the road with your finger. Flip it and land it. Free on Google Play. Play the mini demo in your browser.">
 <meta property="og:image" content="https://elikhour.github.io/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Line Racer: Draw &amp; Drive">
-<meta name="twitter:description" content="Draw the road, drive your car! Physics racing with flips, loops and levels. Free on Google Play.">
+<meta name="twitter:description" content="Draw the road, drive your car! Physics racing with flips, levels and an Endless mode. Free on Google Play.">
 <meta name="twitter:image" content="https://elikhour.github.io/assets/img/og-image.jpg">
 <meta name="twitter:image:alt" content="Line Racer: an orange buggy drives up a hand-drawn black line">
 
@@ -55,12 +55,12 @@
       "@id": "https://elikhour.github.io/#app",
       "name": "Line Racer: Draw & Drive",
       "alternateName": "Line Racer",
-      "description": "A physics racing game where you draw the road with your finger and drive your car on it. Build ramps and bridges, flip in the air and land clean. 36 levels with three stars each, an Endless mode with leaderboards, a daily challenge and a Tutorial level.",
+      "description": "A physics racing game where you draw the road with your finger and drive your car on it. Build ramps and bridges, flip in the air and land on your wheels. A Tutorial level, 36 levels with three stars each, an Endless mode with leaderboards and a daily challenge.",
       "url": "https://elikhour.github.io/",
       "image": "https://elikhour.github.io/assets/img/og-image.jpg",
       "screenshot": [
         "https://elikhour.github.io/assets/img/jelly-922.webp",
-        "https://elikhour.github.io/assets/img/upper-road-922.webp",
+        "https://elikhour.github.io/assets/img/deep-pool-922.webp",
         "https://elikhour.github.io/assets/img/goal-922.webp",
         "https://elikhour.github.io/assets/img/garage-1170.webp"
       ],
@@ -91,10 +91,10 @@
       "mainEntity": [
         { "@type": "Question", "name": "Is Line Racer free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Line Racer: Draw & Drive is free to download and play on Google Play. It has ads and optional in-app purchases; cars can also be unlocked by completing challenges." } },
         { "@type": "Question", "name": "How do you play?", "acceptedAnswer": { "@type": "Answer", "text": "Draw a line with one finger and your car drives on it right away. Hold two fingers (or the Boost button) to speed up or tip back in the air, and three fingers (or the Flip button) to back up or tip forward. Every line costs ink; fuel cans refill it." } },
-        { "@type": "Question", "name": "What game modes are there?", "acceptedAnswer": { "@type": "Answer", "text": "A Tutorial level that teaches every move, 36 hand-made levels with three stars each (finish, beat the time, grab every coin), an Endless mode with weekly and all-time leaderboards, and a daily challenge with a new road every day." } },
+        { "@type": "Question", "name": "What game modes are there?", "acceptedAnswer": { "@type": "Answer", "text": "A Tutorial level that teaches every move, 36 hand-made levels with three stars each (finish, beat the time, grab every coin), an Endless mode with weekly and all-time leaderboards, and a daily challenge: the same track for everyone, new every day." } },
         { "@type": "Question", "name": "Which languages does it support?", "acceptedAnswer": { "@type": "Answer", "text": "English, German, Spanish, Filipino, French, Hindi, Indonesian, Italian, Japanese and Portuguese." } },
         { "@type": "Question", "name": "Is my progress saved if I change phones?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Sign in with Google Play Games and your progress syncs through Saved Games, so it follows you to a new phone." } },
-        { "@type": "Question", "name": "Is it on iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "Line Racer is on Android, through Google Play." } }
+        { "@type": "Question", "name": "Is it on iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "No. Line Racer is on Android, through Google Play." } }
       ]
     }
   ]
@@ -226,7 +226,6 @@ p{margin:0 0 .9em}
 .panel{background:var(--panel);border:3px solid var(--ink);border-radius:20px;padding:26px clamp(16px,3vw,34px) 30px;box-shadow:0 5px 0 var(--ink)}
 .ptitle{text-align:center;font-size:clamp(1.9rem,3.6vw,2.5rem);margin-bottom:4px}
 .psub{text-align:center;color:var(--muted);margin:0 auto 22px;max-width:56ch}
-.kick{display:block;text-align:center;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
 
 /* shop-style tabs */
 .stabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:18px}
@@ -238,7 +237,6 @@ p{margin:0 0 .9em}
 .no-js .tpanel[hidden]{display:grid;margin-top:26px}
 .shot{border:2.5px solid var(--ink);border-radius:12px;overflow:hidden;background:var(--sky)}
 .shot img{width:100%}
-.new{display:inline-block;background:var(--ink);color:#fff;font-size:.72rem;letter-spacing:.14em;border-radius:6px;padding:2px 8px;margin-bottom:10px}
 .tpanel h3{font-size:1.6rem;margin-bottom:8px}
 .tpanel p{color:var(--muted)}
 @media (max-width:760px){.tpanel{grid-template-columns:1fr}}
@@ -342,7 +340,7 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/img/logo-96.webp" width="42" height="42" alt=""><b>Line Racer</b></a>
     <nav class="tabs" aria-label="Main">
-      <a href="#play">Play</a><a href="#new">New</a><a href="#moves">Moves</a><a href="#modes">Modes</a><a href="#garage">Garage</a><a href="#faq">FAQ</a>
+      <a href="#play">Play</a><a href="#moves">How to play</a><a href="#onroad">On the road</a><a href="#modes">Modes</a><a href="#garage">Garage</a><a href="#faq">FAQ</a>
     </nav>
     <span class="coinpill" title="Coins you've picked up in the demo"><img src="/assets/game/coin.png" width="22" height="22" alt="Coins"><span id="nav-coins">0</span></span>
     <a class="gb navy" href="https://play.google.com/store/apps/details?id=com.ElikhourStudios.LineRacerDrawAndDrive" rel="noopener">Get it <i class="tri"></i></a>
@@ -398,81 +396,64 @@ footer a:hover{text-decoration:underline}
 <svg class="road" id="road" aria-hidden="true"><path class="ghost" id="road-ghost"/><path class="drawn" id="road-drawn"/><g id="road-coins"></g><g id="road-car"><image href="/assets/cars/buggy.png" x="-48" y="-50" width="96" height="48"/><image class="rw" href="/assets/wheels/wheel-truck.png" x="-40" y="-14" width="28" height="28"/><image class="rw" href="/assets/wheels/wheel-truck.png" x="12" y="-14" width="28" height="28"/></g></svg>
 <div class="wrap">
 
-<section class="blk" id="new" aria-labelledby="new-title">
+<section class="blk" id="moves" aria-labelledby="moves-title">
   <div class="panel">
-    <span class="kick">What's new in 1.1</span>
-    <h2 class="ptitle" id="new-title">New in the game</h2>
-    <p class="psub">Fresh track pieces, a Tutorial that teaches every move, and more to collect.</p>
-    <div class="stabs" role="tablist" aria-label="New features">
-      <button role="tab" aria-selected="true" aria-controls="tp1" id="tb1">Tutorial</button>
-      <button role="tab" aria-selected="false" aria-controls="tp2" id="tb2">Jelly pads</button>
-      <button role="tab" aria-selected="false" aria-controls="tp3" id="tb3">Pools</button>
-      <button role="tab" aria-selected="false" aria-controls="tp4" id="tb4">Goal</button>
-      <button role="tab" aria-selected="false" aria-controls="tp5" id="tb5">Upper road</button>
-      <button role="tab" aria-selected="false" aria-controls="tp6" id="tb6">Wheels</button>
-    </div>
-    <div class="tpanel" role="tabpanel" id="tp1" aria-labelledby="tb1">
-      <div class="shot"><img src="/assets/img/tutorial-gap-922.webp" srcset="/assets/img/tutorial-gap-460.webp 460w, /assets/img/tutorial-gap-922.webp 922w" sizes="(max-width:760px) 90vw, 560px" width="922" height="504" loading="lazy" decoding="async" alt="Tutorial lesson: a buggy waits before a gap between two blue dots, with the tip 'Now you: draw a line over the gap'"></div>
-      <div><span class="new">NEW</span><h3>The Tutorial level</h3><p>A Tutorial tile now sits first in Levels. It teaches every move, one lesson at a time: draw, boost, tip back, bridge a gap, grab ink and flip. No game over while you learn, and when you finish, Level 1 opens.</p></div>
-    </div>
-    <div class="tpanel" role="tabpanel" id="tp2" aria-labelledby="tb2" hidden>
-      <div class="shot"><img src="/assets/img/jelly-922.webp" srcset="/assets/img/jelly-460.webp 460w, /assets/img/jelly-922.webp 922w" sizes="(max-width:760px) 90vw, 560px" width="922" height="504" loading="lazy" decoding="async" alt="The buggy bounces high off a pink jelly pad towards a hand-drawn line, following a trail of coins"></div>
-      <div><span class="new">NEW</span><h3>Bouncy jelly pads</h3><p>Land on the pink jelly and it throws you high into the air. Follow the coins, then draw where you want to come down.</p></div>
-    </div>
-    <div class="tpanel" role="tabpanel" id="tp3" aria-labelledby="tb3" hidden>
-      <div class="shot"><img src="/assets/img/deep-pool-922.webp" srcset="/assets/img/deep-pool-460.webp 460w, /assets/img/deep-pool-922.webp 922w" sizes="(max-width:760px) 90vw, 560px" width="922" height="504" loading="lazy" decoding="async" alt="The car drives under water through a deep pool with footballs floating on top"></div>
-      <div><span class="new">NEW</span><h3>Pools and deep pools</h3><p>Splash in and the car slows to a crawl under water. Find the ink at the bottom, then climb out the other side.</p></div>
-    </div>
-    <div class="tpanel" role="tabpanel" id="tp4" aria-labelledby="tb4" hidden>
-      <div class="shot"><img src="/assets/img/goal-922.webp" srcset="/assets/img/goal-460.webp 460w, /assets/img/goal-922.webp 922w" sizes="(max-width:760px) 90vw, 560px" width="922" height="504" loading="lazy" decoding="async" alt="A football in a goal with confetti and the text GOAL! +50"></div>
-      <div><span class="new">NEW</span><h3>Score a goal</h3><p>Knock the football into the net and it pays +50 coins.</p></div>
-    </div>
-    <div class="tpanel" role="tabpanel" id="tp5" aria-labelledby="tb5" hidden>
-      <div class="shot"><img src="/assets/img/upper-road-922.webp" srcset="/assets/img/upper-road-460.webp 460w, /assets/img/upper-road-922.webp 922w" sizes="(max-width:760px) 90vw, 560px" width="922" height="504" loading="lazy" decoding="async" alt="Zoomed-out view of Endless mode with an upper road above the main road"></div>
-      <div><span class="new">NEW</span><h3>The upper road</h3><p>In Endless there's now a second road high above the first. Draw your way up to it and the camera zooms out to show the whole climb.</p></div>
-    </div>
-    <div class="tpanel" role="tabpanel" id="tp6" aria-labelledby="tb6" hidden>
-      <div class="shot"><img src="/assets/img/wheels-shop-700.webp" srcset="/assets/img/wheels-shop-460.webp 460w, /assets/img/wheels-shop-700.webp 700w" sizes="(max-width:760px) 90vw, 560px" width="700" height="420" loading="lazy" decoding="async" alt="The wheels shop: Stock, Monster tread, Wooden, Neon rim and Gold rim"></div>
-      <div><span class="new">NEW</span><h3>Wheels shop</h3><p>Buy a set of wheels once and use it on every car: Monster tread, Wooden, Neon rim and Gold rim.</p></div>
+    <h2 class="ptitle" id="moves-title">How to play</h2>
+    <p class="psub">The game's Tutorial teaches these one at a time, with no game over while you learn.</p>
+    <div class="lessons">
+      <div class="tipbox"><i class="hand h1"></i><div><b>Draw</b><span>Draw a line from your car to where you want to go. The car drives on it.</span></div></div>
+      <div class="tipbox"><i class="hand h2"></i><div><b>Boost</b><span>Hold two fingers, or the Boost button, to speed up.</span></div></div>
+      <div class="tipbox"><i class="hand h2"></i><div><b>Tip back</b><span>In the air, two fingers (or Boost) tip the car back.</span></div></div>
+      <div class="tipbox"><i class="hand h3"></i><div><b>Flip</b><span>In the air, three fingers (or Flip) tip the car forward. Land on your wheels.</span></div></div>
+      <div class="tipbox"><i class="hand h1"></i><div><b>Cross a gap</b><span>Draw over the gap, dot to dot, before the car gets there.</span></div></div>
+      <div class="tipbox"><img class="icon" src="/assets/fuel-canister.png" width="40" height="45" alt=""><div><b>Watch your ink</b><span>Drawing uses ink. Fuel cans fill it up. Missed one? Three fingers (or Flip) on the road back you up.</span></div></div>
     </div>
   </div>
 </section>
 
-<section class="blk" id="moves" aria-labelledby="moves-title">
+<section class="blk" id="onroad" aria-labelledby="road-title">
   <div class="panel">
-    <span class="kick">How to play</span>
-    <h2 class="ptitle" id="moves-title">Six moves. One finger to start.</h2>
-    <p class="psub">The Tutorial teaches these one at a time, just like this.</p>
-    <div class="lessons">
-      <div class="tipbox"><i class="hand h1"></i><div><b>Draw</b><span>Draw a line in front of the car. It drives on it right away.</span></div></div>
-      <div class="tipbox"><i class="hand h2"></i><div><b>Boost</b><span>Hold two fingers, or the Boost button, to speed up.</span></div></div>
-      <div class="tipbox"><i class="hand h2"></i><div><b>Tip back</b><span>In the air, keep holding two fingers to tip the car back.</span></div></div>
-      <div class="tipbox"><i class="hand h1"></i><div><b>Bridge the gap</b><span>Draw over the hole, dot to dot, before the car gets there.</span></div></div>
-      <div class="tipbox"><img class="icon" src="/assets/fuel-canister.png" width="40" height="45" alt=""><div><b>Grab the ink</b><span>Every line costs ink. Fuel cans fill it up. Back up with three fingers to grab one behind you.</span></div></div>
-      <div class="tipbox"><i class="hand h3"></i><div><b>Flip</b><span>Hold three fingers, or Flip, to tip forward. Land on your wheels for style points.</span></div></div>
+    <h2 class="ptitle" id="road-title">On the road</h2>
+    <p class="psub">Besides gaps, crates and tunnels, you'll meet these.</p>
+    <div class="stabs" role="tablist" aria-label="Things on the road">
+      <button role="tab" aria-selected="true" aria-controls="tp1" id="tb1">Jelly pads</button>
+      <button role="tab" aria-selected="false" aria-controls="tp2" id="tb2">Pools</button>
+      <button role="tab" aria-selected="false" aria-controls="tp3" id="tb3">Football</button>
+    </div>
+    <div class="tpanel" role="tabpanel" id="tp1" aria-labelledby="tb1">
+      <div class="shot"><img src="/assets/img/jelly-922.webp" srcset="/assets/img/jelly-460.webp 460w, /assets/img/jelly-922.webp 922w" sizes="(max-width:760px) 90vw, 560px" width="922" height="504" loading="lazy" decoding="async" alt="The buggy bounces high off a pink jelly pad towards a hand-drawn line, following a trail of coins"></div>
+      <div><h3>Jelly pads</h3><p>Land on the pink jelly and it throws you high into the air. Follow the coins up, then draw a line to land on before you come down.</p></div>
+    </div>
+    <div class="tpanel" role="tabpanel" id="tp2" aria-labelledby="tb2" hidden>
+      <div class="shot"><img src="/assets/img/deep-pool-922.webp" srcset="/assets/img/deep-pool-460.webp 460w, /assets/img/deep-pool-922.webp 922w" sizes="(max-width:760px) 90vw, 560px" width="922" height="504" loading="lazy" decoding="async" alt="The car drives under water through a deep pool with footballs floating on top"></div>
+      <div><h3>Pools</h3><p>The road dips into water and your car slows right down. Coins wait under water: dive in for them, then boost or draw your way out. Or draw over the top and skip the pool.</p></div>
+    </div>
+    <div class="tpanel" role="tabpanel" id="tp3" aria-labelledby="tb3" hidden>
+      <div class="shot"><img src="/assets/img/goal-922.webp" srcset="/assets/img/goal-460.webp 460w, /assets/img/goal-922.webp 922w" sizes="(max-width:760px) 90vw, 560px" width="922" height="504" loading="lazy" decoding="async" alt="A football in a goal with confetti and the text GOAL! +50"></div>
+      <div><h3>Football</h3><p>Some roads have a ball and a goal. Push the ball into the net with your car for +50 coins.</p></div>
     </div>
   </div>
 </section>
 
 <section class="blk" id="modes" aria-labelledby="modes-title">
   <div class="panel">
-    <span class="kick">Two ways to play</span>
     <h2 class="ptitle" id="modes-title">Levels or Endless</h2>
-    <p class="psub">Hand-made puzzles with three stars each, or one road that never ends.</p>
+    <p class="psub">Hand-made levels with a finish line, or a run that goes on until you crash.</p>
     <div class="modes2">
       <div class="lv" aria-label="The Levels screen">
-        <div class="lv-head"><span>Stars 8/108</span><b>Levels</b><span>36 + Tutorial</span></div>
+        <div class="lv-head"><span>Stars 0/108</span><b>Levels</b><span>36 + Tutorial</span></div>
         <div class="grid" id="lvgrid"></div>
-        <p style="margin:12px 4px 0;color:var(--muted);font-size:.95rem">Three stars each: finish, beat the time, grab every coin. Spiral loops, crate walls, tunnels and ceiling rides.</p>
+        <p style="margin:12px 4px 0;color:var(--muted);font-size:.95rem">Start with the Tutorial, then 36 levels. Each has three stars: reach the finish, beat the time, grab every coin.</p>
       </div>
       <div class="endless">
         <h3><img src="/assets/game/mode_infinity.png" width="48" height="24" alt="">Endless</h3>
-        <p class="best">How far can your line take you?</p>
+        <p class="best">Drive as far as you can. The world speeds up every 500 m.</p>
         <ul>
-          <li>A road that never repeats: jelly, pools, goals, the upper road</li>
-          <li>Weekly and all-time leaderboards</li>
-          <li>Daily challenge: a new road every day</li>
-          <li>Mystery boxes with coins, paints and surprises</li>
+          <li>Power-ups on the road (below)</li>
+          <li>Gold Rush: land flips to fill the meter, then 10 seconds of double coins and free ink</li>
+          <li>Weekly and all-time leaderboards; the weekly top 3 win prizes</li>
+          <li>Daily challenge: the same track for everyone, new every day</li>
+          <li>Three daily missions</li>
         </ul>
         <div class="badges" aria-label="Power-ups">
           <figure><img src="/assets/game/powerup_badge_shield.png" width="52" height="52" alt="">Shield</figure>
@@ -489,9 +470,8 @@ footer a:hover{text-decoration:underline}
 
 <section class="blk" id="garage" aria-labelledby="garage-title">
   <div class="panel garage">
-    <span class="kick">The garage</span>
-    <h2 class="ptitle" id="garage-title">Pick your ride</h2>
-    <p class="psub">Unlock cars with challenges or coins. Paint them, swap the wheels, pick a scene and a colour theme.</p>
+    <h2 class="ptitle" id="garage-title">The garage</h2>
+    <p class="psub">10 cars. Each unlocks when you finish its challenges, or buy it with coins (the price drops for every challenge you finish).</p>
     <div class="carname" id="carname" aria-live="polite">Buggy</div>
     <div class="carousel" id="carousel"></div>
     <div class="paints" role="group" aria-label="Paint">
@@ -501,19 +481,18 @@ footer a:hover{text-decoration:underline}
     </div>
     <div class="paintname" id="paintname">Original</div>
     <div class="arrows"><button class="gb sq" type="button" id="prev" aria-label="Previous car">‹</button><button class="gb sq" type="button" id="next" aria-label="Next car">›</button></div>
-    <ul class="collect" aria-label="Things to collect"><li>Paints</li><li>Wheels</li><li>Lines</li><li>Trails</li><li>Scenes</li><li>Colour themes</li><li>Daily streak</li><li>Achievements</li></ul>
+    <p class="psub" style="margin-top:18px">Spend your coins on paints, wheels, line colours, trails, scenes and colour themes. Wheels and trails work on every car.</p>
   </div>
 </section>
 
 <section class="blk" id="trailer" aria-labelledby="video-title">
   <div class="panel">
-    <span class="kick">See it in action</span>
-    <h2 class="ptitle" id="video-title">Gameplay</h2>
-    <p class="psub">Watch a run, then scroll the screenshots.</p>
+    <h2 class="ptitle" id="video-title">Gameplay video</h2>
+    <p class="psub">Drawing, stunts, ink and fuel, in the real game.</p>
     <button class="yt" id="yt" type="button" data-id="Gp4nQGcSLeo" aria-label="Play the Line Racer gameplay video (loads YouTube)"><span class="gb white">Play video <i class="tri"></i></span></button>
     <div class="strip" role="region" aria-label="Screenshots" tabindex="0">
-      <figure><div class="shot"><img src="/assets/img/tutorial-tilt-460.webp" width="460" height="251" loading="lazy" decoding="async" alt="Tutorial tip: in the air, three fingers tip forward, two fingers tip back"></div><figcaption>Tip back, tip forward</figcaption></figure>
-      <figure><div class="shot"><img src="/assets/img/pool-460.webp" width="460" height="212" loading="lazy" decoding="async" alt="The buggy does a wheelie on a drawn line before a pool"></div><figcaption>Wheelie into the pool</figcaption></figure>
+      <figure><div class="shot"><img src="/assets/img/tutorial-tilt-460.webp" width="460" height="251" loading="lazy" decoding="async" alt="Tutorial tip: in the air, three fingers tip forward, two fingers tip back"></div><figcaption>The Tutorial</figcaption></figure>
+      <figure><div class="shot"><img src="/assets/img/pool-460.webp" width="460" height="212" loading="lazy" decoding="async" alt="The buggy does a wheelie on a drawn line before a pool"></div><figcaption>A wheelie before a pool</figcaption></figure>
       <figure><div class="shot"><img src="/assets/img/garage-600.webp" width="600" height="277" loading="lazy" decoding="async" alt="The garage with car cards, paints and the Levels and Endless buttons"></div><figcaption>The garage</figcaption></figure>
       <figure><div class="shot"><img src="/assets/img/levels-320.webp" width="320" height="448" loading="lazy" decoding="async" alt="The Levels screen with the Tutorial tile first" style="max-height:180px;width:auto;margin:auto"></div><figcaption>Levels</figcaption></figure>
     </div>
@@ -522,23 +501,20 @@ footer a:hover{text-decoration:underline}
 
 <section class="blk faq" id="faq" aria-labelledby="faq-title">
   <div class="panel">
-    <span class="kick">FAQ</span>
-    <h2 class="ptitle" id="faq-title">Questions</h2>
-    <p class="psub">The short answers.</p>
+    <h2 class="ptitle" id="faq-title">FAQ</h2>
     <details><summary>Is Line Racer free?</summary><p>Yes. Line Racer: Draw &amp; Drive is free to download and play on Google Play. It has ads and optional in-app purchases; cars can also be unlocked by completing challenges.</p></details>
     <details><summary>How do you play?</summary><p>Draw a line with one finger and your car drives on it right away. Hold two fingers (or the Boost button) to speed up or tip back in the air, and three fingers (or the Flip button) to back up or tip forward. Every line costs ink; fuel cans refill it.</p></details>
-    <details><summary>What game modes are there?</summary><p>A Tutorial level that teaches every move, 36 hand-made levels with three stars each (finish, beat the time, grab every coin), an Endless mode with weekly and all-time leaderboards, and a daily challenge with a new road every day.</p></details>
+    <details><summary>What game modes are there?</summary><p>A Tutorial level that teaches every move, 36 hand-made levels with three stars each (finish, beat the time, grab every coin), an Endless mode with weekly and all-time leaderboards, and a daily challenge: the same track for everyone, new every day.</p></details>
     <details><summary>Which languages does it support?</summary><p>English, German, Spanish, Filipino, French, Hindi, Indonesian, Italian, Japanese and Portuguese.</p></details>
     <details><summary>Is my progress saved if I change phones?</summary><p>Yes. Sign in with Google Play Games and your progress syncs through Saved Games, so it follows you to a new phone.</p></details>
-    <details><summary>Is it on iPhone?</summary><p>Line Racer is on Android, through Google Play.</p></details>
+    <details><summary>Is it on iPhone?</summary><p>No. Line Racer is on Android, through Google Play.</p></details>
   </div>
 </section>
 
 <section class="blk final" aria-labelledby="final-title">
   <div class="panel">
-    <span class="kick">Ready?</span>
-    <h2 class="ptitle" id="final-title">How far can your line take you?</h2>
-    <p class="psub">Free on Google Play. Your first road is one finger away.</p>
+    <h2 class="ptitle" id="final-title">Get Line Racer</h2>
+    <p class="psub">Free on Google Play for Android.</p>
     <div class="btns">
       <a class="gb" href="#play">Play the demo again</a>
       <a class="gb navy" href="https://play.google.com/store/apps/details?id=com.ElikhourStudios.LineRacerDrawAndDrive" rel="noopener">Get it on Google Play <i class="tri"></i></a>
