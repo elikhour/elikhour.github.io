@@ -34,7 +34,7 @@
   var HULL = [[-1.24, -0.5], [-1.15, -0.1], [-0.85, 0.12], [-0.55, 0.36], [0, 0.36], [0.55, 0.36], [0.95, 0.12], [1.3, -0.12], [1.3, -0.5]];
 
   var img = {};
-  ['car:/assets/cars/buggy.png', 'wheel:/assets/wheels/wheel-truck.png', 'coin:/assets/game/coin.png',
+  ['car:/assets/cars/buggy.png', 'wheel:/assets/game/monster-truck-90.png', 'coin:/assets/game/coin.png',
    'can:/assets/fuel-canister.png', 'crate:/assets/game/crate.png', 'hand:/assets/game/one-finger.png'].forEach(function (s) {
     var k = s.split(':')[0]; img[k] = new Image(); img[k].src = s.slice(k.length + 1);
   });
@@ -651,7 +651,7 @@
     }
     // wheels
     for (i = 0; i < 2; i++) {
-      var w = wheels[i], p = toScreen(w.x, w.y), r = WHEEL_R * sc * 1.04;
+      var w = wheels[i], p = toScreen(w.x, w.y), r = 0.4275 * sc; // the game's tyre: 90 px at 100 px/m, scale 0.95
       ctx.save(); ctx.translate(p[0], p[1]); ctx.rotate(-w.spin);
       if (ready(img.wheel)) ctx.drawImage(img.wheel, -r, -r, 2 * r, 2 * r);
       else { ctx.fillStyle = '#333'; ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.fill(); }

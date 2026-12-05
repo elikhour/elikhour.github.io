@@ -282,14 +282,11 @@ p{margin:0 0 .9em}
 .ccard{background:#fff;border:2.5px solid var(--ink);border-radius:14px;display:grid;place-items:center;cursor:pointer;transition:all .25s}
 .ccard.side{width:150px;height:100px;opacity:.9}
 .ccard.main{width:min(300px,62vw);height:190px;border-width:3px}
-.ccard .car{position:relative;width:76%;aspect-ratio:256/170}
+.ccard .car{position:relative;width:76%}
 .ccard.side .car{width:72%}
-.car .ch{position:absolute;left:0;top:0;width:100%;transition:filter .3s}
-.car .w{position:absolute;width:29%;bottom:0}
-.car .w.b{left:5%}.car .w.f{right:6%}
-.car.mon .w{width:35%;bottom:-6%}
+.car .ch,.car .w{position:absolute;max-width:none}.car .ch{transition:filter .3s}
 .spin .w{animation:spin .9s cubic-bezier(.2,.6,.4,1)}
-@keyframes spin{to{transform:rotate(-720deg)}}
+@keyframes spin{to{transform:rotate(720deg)}}
 .paints{display:flex;justify-content:center;gap:14px;margin:18px 0 4px}
 .paints button{width:34px;height:34px;border-radius:50%;border:2px solid var(--ink);cursor:pointer;padding:0}
 .paints button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:3px}
@@ -393,7 +390,7 @@ footer a:hover{text-decoration:underline}
 </section>
 
 <div class="run" id="run">
-<svg class="road" id="road" aria-hidden="true"><path class="ghost" id="road-ghost"/><path class="drawn" id="road-drawn"/><g id="road-coins"></g><g id="road-car"><image href="/assets/cars/buggy.png" x="-48" y="-50" width="96" height="48"/><image class="rw" href="/assets/wheels/wheel-truck.png" x="-40" y="-14" width="28" height="28"/><image class="rw" href="/assets/wheels/wheel-truck.png" x="12" y="-14" width="28" height="28"/></g></svg>
+<svg class="road" id="road" aria-hidden="true"><path class="ghost" id="road-ghost"/><path class="drawn" id="road-drawn"/><g id="road-coins"></g><g id="road-car"><image class="rw" href="/assets/game/monster-truck-90.png" x="-49.03" y="-32.06" width="32.06" height="32.06"/><image class="rw" href="/assets/game/monster-truck-90.png" x="21.47" y="-32.06" width="32.06" height="32.06"/><image href="/assets/cars/buggy.png" x="-46.76" y="-65.76" width="96" height="48.38"/></g></svg>
 <div class="wrap">
 
 <section class="blk" id="moves" aria-labelledby="moves-title">

@@ -34,16 +34,26 @@
   }
 
   // ---- garage carousel ----
+  // Each car as its prefab builds it (metres, y up): body sprite 2.56 m wide, h tall, centred at
+  // (0.033, -0.259); both tyres the game's monster-truck-90 (0.9 m at scale 1) at wx, wy, scale s,
+  // drawn behind the body.
   var cars = [
-    { n: 'Buggy', ch: 'buggy', w: 'wheels/wheel-truck.png' },
-    { n: 'Monster Car', ch: 'monster-car', w: 'game/monster-truck-90.png', mon: 1 },
-    { n: 'Jungle Taxi', ch: 'jungle-taxi', w: 'wheels/wheel-truck.png' },
-    { n: 'Car', ch: 'normal-car', w: 'wheels/wheel-truck.png' }
+    { n: 'Buggy', ch: 'buggy', h: 1.29, wx: [-0.88, 1.0], wy: -0.94, s: 0.95 },
+    { n: 'Monster Car', ch: 'monster-car', h: 1.19, wx: [-0.721, 1.0], wy: -1.05, s: 1 },
+    { n: 'Jungle Taxi', ch: 'jungle-taxi', h: 1.17, wx: [-0.59, 0.965], wy: -1.06, s: 0.95 },
+    { n: 'Car', ch: 'normal-car', h: 1.19, wx: [-0.849, 0.911], wy: -1.0, s: 0.9 }
   ];
   var ci = 0, paint = 'none', car = $('carousel');
   function carHtml(c, main) {
-    return '<div class="car' + (c.mon ? ' mon' : '') + '"><img class="ch" src="/assets/cars/' + c.ch + '.png" width="256" height="120" alt="' + (main ? c.n : '') + '"' + (main ? ' style="filter:' + paint + '"' : '') + '>' +
-      '<img class="w b" src="/assets/' + c.w + '" width="64" height="64" alt=""><img class="w f" src="/assets/' + c.w + '" width="64" height="64" alt=""></div>';
+    var r = 0.45 * c.s, bx = 0.033, by = -0.259;
+    var x0 = Math.min(bx - 1.28, c.wx[0] - r), x1 = Math.max(bx + 1.28, c.wx[1] + r);
+    var y1 = by + c.h / 2, y0 = Math.min(by - c.h / 2, c.wy - r), W = x1 - x0, H = y1 - y0;
+    function box(x, y, w, h) { // centre x, y; size w, h (metres) -> % of the car's box
+      return 'left:' + ((x - w / 2 - x0) / W * 100) + '%;top:' + ((y1 - y - h / 2) / H * 100) + '%;width:' + (w / W * 100) + '%;height:' + (h / H * 100) + '%';
+    }
+    var tyre = function (x, k) { return '<img class="w ' + k + '" src="/assets/game/monster-truck-90.png" width="90" height="90" alt="" style="' + box(x, c.wy, 2 * r, 2 * r) + '">'; };
+    return '<div class="car" style="aspect-ratio:' + W + '/' + H + '">' + tyre(c.wx[0], 'b') + tyre(c.wx[1], 'f') +
+      '<img class="ch" src="/assets/cars/' + c.ch + '.png" width="256" height="' + Math.round(c.h * 100) + '" alt="' + (main ? c.n : '') + '" style="' + box(bx, by, 2.56, c.h) + (main ? ';filter:' + paint : '') + '"></div>';
   }
   function drawCars(spin) {
     if (!car) return;
@@ -162,10 +172,10 @@
     var dx = p2.x - p.x, dy = p2.y - p.y, dir = dx < -0.01 ? -1 : 1;
     var ang = Math.atan2(dy * dir, Math.abs(dx) || 0.001) * 180 / Math.PI;
     if (Math.abs(ang) > 32) ang = Math.sign(ang) * 32;
-    carG.setAttribute('transform', 'translate(' + p.x + ' ' + p.y + ') scale(' + dir + ' 1) rotate(' + ang + ') translate(0 -17)');
-    var spin = (L / 14) * 180 / Math.PI;
-    wheelsImg[0].setAttribute('transform', 'rotate(' + spin + ' -26 0)');
-    wheelsImg[1].setAttribute('transform', 'rotate(' + spin + ' 26 0)');
+    carG.setAttribute('transform', 'translate(' + p.x + ' ' + p.y + ') scale(' + dir + ' 1) rotate(' + ang + ') translate(0 -3)');
+    var spin = (L / 16.03) * 180 / Math.PI; // rolls without slipping
+    wheelsImg[0].setAttribute('transform', 'rotate(' + spin + ' -33 -16.03)');
+    wheelsImg[1].setAttribute('transform', 'rotate(' + spin + ' 37.5 -16.03)');
     carG.style.opacity = L <= 0 || L >= total ? 0 : 1;
     roadCoins.forEach(function (c) {
       if (!c.got && L >= c.l) { c.got = true; c.el.classList.add('got'); if (navCoins) navCoins.textContent = (+navCoins.textContent || 0) + 1; }
